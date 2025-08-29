@@ -9,10 +9,6 @@ The primary goal of this assignment was to build two distinct applications:
 1.  **Application API (Echo API):** A simple HTTP API with a single endpoint that accepts POST requests with any JSON payload and responds with an HTTP 200 status code, echoing the exact JSON payload received. Multiple instances of this API can be run simultaneously (e.g., on different ports).
 2.  **Round Robin API:** An HTTP API that receives POST requests and routes them to one of the configured Application API instances using a custom-coded round-robin load-balancing logic. It then relays the response from the chosen Application API back to the client.
 
-Additionally, the project considers:
-*   **Downtime Handling:** How the Round Robin API handles unresponsive Application API instances.
-*   **Slow API Handling:** How the Round Robin API handles slow Application API instances (using timeouts).
-*   **Testing:** How the entire application is tested.
 
 ## Project Structure
 
